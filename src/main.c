@@ -11,7 +11,7 @@
 
 
 typedef enum Mark {
-	unmakred = '.',
+	unmarked = '.',
 	marked_x = 'X',
 	marked_o = 'O'
 } Mark;
